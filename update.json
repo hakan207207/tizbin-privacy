@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "latestVersionCode": 27,
+  "latestVersionName": "0.2.16",
+  "minimumVersionCode": 27,
+  "forceUpdate": false,
+  "title": "نسخه جدید تیزبین رسید!",
+  "message": "نسخه جدید بازی تیزبین در مایکت منتشر شده است.",
+  "changes": [
+    "بهبود عملکرد بازی",
+    "رفع مشکلات نسخه قبلی"
+  ],
+  "marketUrl": "https://myket.ir/app/com.aistudio.tizbin.kqmzxp"
+}
